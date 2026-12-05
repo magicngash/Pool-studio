@@ -1,0 +1,6 @@
+{
+  "name": "CueMaster Lite",
+  "description": "Local-network 32-player pool tournament management dashboard and Smart TV spectator scoreboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
